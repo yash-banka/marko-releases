@@ -1,24 +1,9 @@
-# Privacy Policy — Marko
+# Privacy Policy: Marko
 
-_Last updated: August 3, 2026_
+Marko's privacy policy has moved to:
 
-Marko does not collect, transmit, or store any personal data. The app renders
-Markdown files locally on your Mac and makes no network connections of its own.
-There is no analytics, no tracking, and no account.
+**<https://www.yashbanka.com/marko/privacy>**
 
-## On-device intelligence
+It covers the App Store versions of Marko and the older Mac download from GitHub (up to version 1.4.2).
 
-Document Intelligence features (summarize, ask, explain) run entirely on your
-device using Apple Intelligence. Your document content is never sent to us or to
-any server.
-
-## Your files
-
-Files you open are displayed only; Marko never modifies or uploads them. A
-document you open may itself reference remote content (for example an image at an
-`https://` URL), which your Mac would load the same way a web browser does; Marko
-neither adds nor controls that.
-
-## Contact
-
-Questions: <https://yashbanka.com/marko>
+Questions: <marko@yashbanka.com>
